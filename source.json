@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/nathanialf/ico-pc.git",
+  "base": "bfe27a0427094ba736190b0be178e674c98c8ef2",
+  "port": "fb79d0baaf872e7466e25fa0f47e8af507db1a28",
+  "patch_sha256": "bc5d9fd0d5d97b249c931b35cba4975a3bc9b455fce8943c44f0ce3cfa469088",
+  "version": "0.1.0"
+}

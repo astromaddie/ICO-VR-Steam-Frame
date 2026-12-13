@@ -1,0 +1,27 @@
+{
+  "id": "ico",
+  "folder": "ICOVR",
+  "title": "ICO VR",
+  "inputs": {
+    "disc": "your ICO disc image"
+  },
+  "tool": null,
+  "extensions": [
+    ".bin",
+    ".iso",
+    ".chd"
+  ],
+  "local_build": false,
+  "executables": [
+    "ico_pc"
+  ],
+  "files": [
+    "ico_pc",
+    "ico_pc.map",
+    "libSDL3.so.0",
+    "libopenxr_loader.so.1"
+  ],
+  "state_dirs": [
+    "userdata"
+  ]
+}
